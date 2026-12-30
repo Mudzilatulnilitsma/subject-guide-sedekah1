@@ -1,0 +1,1 @@
+function filterBooks(books,q,cat){const text=q.trim().toLocaleLowerCase('id');return books.filter(b=>(cat==='Semua'||b.category===cat)&&[b.title,b.author,b.category,b.description].join(' ').toLocaleLowerCase('id').includes(text));}
